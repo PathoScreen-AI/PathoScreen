@@ -43,6 +43,7 @@ ENV/
 data/cell_emb/input_cell_matrix.pkl
 data/cache/
 output/
+external/scFoundation
 
 # Logs
 *.log
