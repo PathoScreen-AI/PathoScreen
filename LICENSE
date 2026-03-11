@@ -1,0 +1,57 @@
+MIT License
+
+Copyright (c) 2024 PathoScreen Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+===============================================================================
+ATTRIBUTION AND THIRD-PARTY LICENSES
+===============================================================================
+
+This software incorporates material from the following third-party projects:
+
+1. scFoundation: Large Scale Foundation Model on Single-cell Transcriptomics
+   - Original work Copyright (c) Nature Methods (2024)
+   - Licensed under the Apache License, Version 2.0 (the "License");
+   - A copy of the Apache 2.0 License is included below.
+   - The scFoundation code is incorporated in the external/scFoundation/ directory
+
+   You may not use this software except in compliance with the License.
+   You may obtain a copy of the License at:
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+   ========================================================================
+   Apache License 2.0
+   ========================================================================
+
+   See external/scFoundation/LICENSE for the complete license text.
+
+2. Code in the src/models.py file includes elements adapted from PyTorch examples
+   and follows the MIT/BSD-style license common to PyTorch projects.
+
+This software acknowledges the foundational work of the scFoundation team and 
+their contributions to the field of single-cell transcriptomics modeling.

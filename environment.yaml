@@ -1,0 +1,34 @@
+name: pathoscreen
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10  
+  - pip=25.2
+  - pytorch=2.3
+  - pytorch-cuda=12.1
+  - cuda-toolkit=12.1
+  - ninja         
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - pandas=2.3.2
+  - scikit-learn=1.7.2
+  - joblib=1.5.2
+  - rdkit=2025.03.6
+  - pyyaml=6.0.2
+  - tqdm=4.67.1
+  - matplotlib-base=3.10.6
+  - seaborn=0.13.2
+  - xgboost=3.0.1
+  - optuna=4.5.0
+  - scanpy
+  - pydantic>=2.0.0 
+  - psutil          
+  - pip:
+      - einops==0.8.2
+      - deepspeed==0.18.6
+      - local-attention
+      - hjson       
+      - py-cpuinfo 

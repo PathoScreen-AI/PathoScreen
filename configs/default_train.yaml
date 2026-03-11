@@ -1,0 +1,28 @@
+# configs/default_train.yaml
+data:
+  # Placeholders, usually overridden by CLI
+  train_path: "data/pathways/P{pathway_id}/train.csv"
+  test_path: "data/pathways/P{pathway_id}/test.csv"
+  cell_matrix_path: "data/cell_emb/input_cell_matrix.pkl"
+
+# model:
+  # The following are optional architectural hyperparameters(if not specified, the default architecture will be used)
+  # hid_dim: 256
+  # n_layers: 3
+  # n_heads: 8
+  # pf_dim: 1024
+  # mlp_hid_dims: [512, 512, 128]
+  # dropout: 0.2
+  # gene_dropout: 0.5
+  # mlp_dropout: 0.2
+
+train:
+  seed: 4
+  epochs: 300
+  batch_size: 32
+  lr: 1.0e-4
+  weight_decay: 1.0e-6
+  focal_alpha: 0.75
+  focal_gamma: 2.5
+  num_workers: 4
+  pin_memory: true
