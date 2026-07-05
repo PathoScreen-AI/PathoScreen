@@ -50,3 +50,10 @@ external/scFoundation
 
 # Jupyter
 .ipynb_checkpoints
+
+# Ad-hoc single-compound analysis scripts/outputs (not part of the package)
+analyze_gw*.py
+gw441756_*
+
+# Local-only, not for upstream
+CLAUDE.md

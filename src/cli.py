@@ -121,6 +121,18 @@ def main():
     calib_parser.add_argument("--test_data_root", type=str, required=True)
     calib_parser.add_argument("--emb_path", type=str, required=True)
     calib_parser.add_argument("--output_root", type=str, default="output")
+    calib_parser.add_argument(
+        "--use_pretrained",
+        action="store_true",
+        help="Load official pretrained checkpoints from checkpoints/P{id}.pt and save "
+             "calibrators back to checkpoints/ alongside brier_scores.json",
+    )
+    calib_parser.add_argument(
+        "--smiles_cache",
+        type=str,
+        default=None,
+        help="Path to pre-computed SMILES graph cache (used when --use_pretrained is set)",
+    )
 
     # ==========================================
     # --- 4. Build Cache Command (Data Prep) ---

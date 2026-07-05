@@ -38,8 +38,7 @@ class ModelCalibrator:
 
     def fit(self, probs, labels):
         self.iso_reg.fit(probs, labels)
-        calib_probs = self.iso_reg.predict(probs)
-        self.brier_score = brier_score_loss(labels, calib_probs)
+        self.brier_score = brier_score_loss(labels, probs)
         return self.brier_score
 
     def predict(self, probs: np.ndarray) -> np.ndarray:
@@ -109,14 +108,16 @@ def generate_final_ranking(args):
 
     print(f"Generating final candidate ranking from predictions in: {args.pred_dir}")
 
+    # Brier scores computed on raw (uncalibrated) probabilities from the pretrained models
+    # on each pathway's held-out test set.
     OFFICIAL_BRIER_SCORES = {
-        "0": 0.0475,  # Fatty acid metabolism
-        "1": 0.0424,  # Liver insulin signaling
-        "2": 0.0813,  # Antioxidant defense
-        "3": 0.0545,  # Anti-apoptosis
-        "4": 0.0297,  # Mitochondrial function
-        "5": 0.0529,  # Anti-inflammation
-        "6": 0.0448,  # TGF-beta signaling
+        "0": 0.1055,  # Fatty acid metabolism
+        "1": 0.0990,  # Liver insulin signaling
+        "2": 0.1369,  # Antioxidant defense
+        "3": 0.1647,  # Anti-apoptosis
+        "4": 0.0728,  # Mitochondrial function
+        "5": 0.0967,  # Anti-inflammation
+        "6": 0.1538,  # TGF-beta signaling
     }
 
     brier_scores = {}
